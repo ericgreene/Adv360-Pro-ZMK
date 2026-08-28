@@ -1,0 +1,5 @@
+{
+  "name": "Adv360 Pro ZMK",
+  "user": "ubuntu",
+  "install": "./.cursor/install.sh"
+}
